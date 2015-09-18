@@ -2,15 +2,13 @@
 
 Retrieves a list of all organizations.
 
-*Accessible to*
+**Accessible to**
 * administrators
 
-Parameters
-==========
+**Parameters**
 None.
 
-Result
-======
+**Result**
 ```
 200 OK
 
