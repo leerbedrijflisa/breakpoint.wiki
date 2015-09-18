@@ -1,3 +1,5 @@
+`GET /organizations/`
+
 Retrieves a list of all organizations.
 
 Accessible for:
