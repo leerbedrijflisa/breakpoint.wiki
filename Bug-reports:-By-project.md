@@ -10,7 +10,7 @@ Retrieves a list of all bug reports in a specific project.
 
 TBD
 
-** Result **
+**Result**
 
 ```
 200 OK
