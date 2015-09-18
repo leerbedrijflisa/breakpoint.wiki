@@ -2,7 +2,7 @@
 
 Retrieves a list of all organizations.
 
-Accessible for:
+*Accessible to*
 * administrators
 
 Parameters
