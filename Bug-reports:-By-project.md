@@ -37,4 +37,4 @@ TBD
 ```
 
 * `assignedTo` can either be a string with the name of the group or an object describing a specific project member.
-* `comments` are limited to the newest twenty. You can retrieve the other comments at `/comments/{organization}/{project}/{bug-report}`.
+* `comments` are limited to the newest twenty. You can retrieve the other comments at `/comments/{organization}/{project}/{bug-report}/`.
