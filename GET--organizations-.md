@@ -1,0 +1,28 @@
+Retrieves a list of all organizations.
+
+Accessible for:
+* administrators
+
+Parameters
+==========
+None.
+
+Result
+======
+```HTTP
+200 OK
+
+[{
+  url: "http://breakpoint.leerbedrijflisa.nl/organizations/davinci/",
+  name: "Da Vinci College",
+  members: [{
+    role: "manager",
+    userName: "joostronkesagerbeek",
+    fullName: "Joost Ronkes Agerbeek"
+  }, ...],
+  projects: [{
+    url: "http://breakpoint.leerbedrijflisa.nl/projects/davinci/excelsis/",
+    name: "Excelsis"
+  }, ...]
+}, ...]
+```
