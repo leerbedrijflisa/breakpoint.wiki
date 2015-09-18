@@ -9,7 +9,7 @@ None.
 
 Result
 ======
-```HTTP
+```
 200 OK
 
 [{
