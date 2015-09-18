@@ -3,12 +3,15 @@
 Retrieves a list of all organizations.
 
 **Accessible to**
+
 * administrators
 
 **Parameters**
+
 None.
 
 **Result**
+
 ```
 200 OK
 
