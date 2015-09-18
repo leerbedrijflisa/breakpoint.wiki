@@ -13,7 +13,11 @@ TBD
 **Result**
 
 ```
-200 OK
+HTTP/1.1 200 OK
+Link: <http://breakpoint.leerbedrijflisa.nl/lola/stacktrace/>;rel="first"
+      <http://breakpoint.leerbedrijflisa.nl/lola/stacktrace/?page=2>;rel="prev",
+      <http://breakpoint.leerbedrijflisa.nl/lola/stacktrace/?page=4>;rel="next",
+      <http://breakpoint.leerbedrijflisa.nl/lola/stacktrace/?page=7>;rel="last"
 
 [{
   url: "http://breakpoint.leerbedrijflisa.nl/lola/stacktrace/41",
