@@ -13,7 +13,7 @@ None.
 **Result**
 
 ```
-200 OK
+HTTP/1.1 200 OK
 
 {
   "count": 5,
@@ -33,7 +33,7 @@ None.
           "fullName": "petruviusfrummelsnits"
         }
       }, ...],
-    }
+    },
     "projects": {
       "href": "http://breakpoint.leerbedrijflisa.nl/projects/lola/",
       "count": 2,
