@@ -65,5 +65,5 @@ Link: <http://breakpoint.leerbedrijflisa.nl/bug-reports/lola/stacktrace/>;rel="f
 }
 ```
 
-* `assignedTo` can either be a string with the name of the group (`manager`, `developer`, `tester`, or `follower`) or an object describing a specific project member.
+* `assignedTo` can either be a string with the name of the group (`manager`, `developer`, `tester`, or `follower`) or an object describing a specific project member. Note that the names of these groups are singular, because this makes it easier to compare them to the role of a member.
 * The role of a member doesn't change after the fact. For example, if Onik reports a bug as a tester and later becomes a programmer on the project, his role in the bug report will still be that of tester. This also goes for the role a member has when posting a comment.
